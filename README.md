@@ -3,9 +3,9 @@
 ## docker 
 
 ```
-docker run --rm -p 8008:8000 voiceprint-record
+docker run --rm -p 8008:8000 wjn0918/voiceprint-record
 ```
 
 
 
-docker build -t voiceprint-record:0.01 .
+docker build -t wjn0918/voiceprint-record .
